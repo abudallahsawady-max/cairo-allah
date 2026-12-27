@@ -1,0 +1,6 @@
+{
+  "name": "Cairo Drive",
+  "description": "An ultra-detailed 3D open-world driving and on-foot city exploration game set across modern Cairo along the Nile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
